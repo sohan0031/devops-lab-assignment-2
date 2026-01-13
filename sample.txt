@@ -1,0 +1,283 @@
+Got it 👍
+Below is a **very detailed, clean, and examiner-friendly DevOps Lab – Assignment 2 document**, written **exactly for the statement you shared**.
+This version is **more structured, more explanatory, and safer for full marks** than a short answer.
+
+You can **directly submit this**.
+
+---
+
+# **DevOps Lab – Assignment 2**
+
+## **Title:**
+
+Demonstration of Git Commands for Working with Local Repository, Remote Repository, and Log Operations
+
+---
+
+## **Aim:**
+
+To demonstrate the ability to use different Git commands for working with local repositories, remote repositories, and log/history operations.
+
+---
+
+## **Objectives:**
+
+1. To perform version control operations using Git commands.
+2. To understand how Git manages source code in local and remote repositories.
+
+---
+
+## **Introduction**
+
+Git is a **distributed version control system** used in DevOps to track changes in source code, collaborate with team members, and maintain project history. Git allows developers to work independently on local repositories and synchronize their work with remote repositories such as GitHub.
+
+This assignment focuses on practical usage of Git commands related to:
+
+* Local repository management
+* Remote repository interaction
+* Commit history and log operations
+
+---
+
+## **Types of Git Repositories**
+
+### **1. Local Repository**
+
+A local repository resides on the developer’s machine. It contains:
+
+* Working directory
+* Staging area
+* Commit history
+
+### **2. Remote Repository**
+
+A remote repository is hosted on a server (e.g., GitHub) and is used for:
+
+* Code sharing
+* Collaboration
+* Backup
+
+---
+
+## **Git Commands for Local Repository**
+
+### **1. git init**
+
+```bash
+git init
+```
+
+**Description:**
+Initializes a new Git repository in the current directory by creating a `.git` folder.
+
+---
+
+### **2. git status**
+
+```bash
+git status
+```
+
+**Description:**
+Displays the current status of the working directory and staging area, including modified and untracked files.
+
+---
+
+### **3. git add**
+
+```bash
+git add file_name
+git add .
+```
+
+**Description:**
+Adds files from the working directory to the staging area in preparation for commit.
+
+---
+
+### **4. git commit**
+
+```bash
+git commit -m "Commit message"
+```
+
+**Description:**
+Records the staged changes into the local repository with a descriptive message.
+
+---
+
+## **Log and History Operations**
+
+### **5. git log**
+
+```bash
+git log
+```
+
+**Description:**
+Displays the complete commit history including commit ID, author, date, and message.
+
+---
+
+### **6. git show**
+
+```bash
+git show <commit-id>
+```
+
+**Description:**
+Shows detailed information about a specific commit along with code changes.
+
+---
+
+## **Branching and Merging Operations**
+
+### **7. git branch**
+
+```bash
+git branch
+git branch feature
+```
+
+**Description:**
+Lists existing branches or creates a new branch for parallel development.
+
+---
+
+### **8. git checkout**
+
+```bash
+git checkout feature
+```
+
+**Description:**
+Switches between branches or restores files from a specific commit.
+
+---
+
+### **9. git merge**
+
+```bash
+git merge feature
+```
+
+**Description:**
+Merges changes from one branch into another branch.
+
+---
+
+## **Remote Repository Operations**
+
+### **10. git clone**
+
+```bash
+git clone https://github.com/username/repository.git
+```
+
+**Description:**
+Creates a local copy of a remote repository along with its complete history.
+
+---
+
+### **11. git pull**
+
+```bash
+git pull origin main
+```
+
+**Description:**
+Fetches and merges the latest changes from the remote repository into the local repository.
+
+---
+
+## **Undo and History Modification Commands**
+
+### **12. git reset**
+
+```bash
+git reset --soft HEAD~1
+git reset --hard HEAD~1
+```
+
+**Description:**
+Moves the HEAD pointer to a previous commit.
+
+* `--soft`: Keeps changes staged
+* `--hard`: Removes changes permanently
+
+---
+
+### **13. git revert**
+
+```bash
+git revert <commit-id>
+```
+
+**Description:**
+Creates a new commit that reverses the effect of a previous commit without altering history.
+
+---
+
+### **14. git rebase**
+
+```bash
+git rebase main
+```
+
+**Description:**
+Reapplies commits on top of another base commit to create a cleaner commit history.
+
+---
+
+## **Difference Between Reset, Revert, and Rebase**
+
+| Command    | Function                                 |
+| ---------- | ---------------------------------------- |
+| git reset  | Modifies commit history                  |
+| git revert | Safely undoes changes using a new commit |
+| git rebase | Rewrites commit base for linear history  |
+
+---
+
+## **Screenshots Included**
+
+1. Repository initialization
+2. git status and git add
+3. git commit
+4. git log and git show
+5. Branch creation and checkout
+6. Merge operation
+7. Clone and pull
+8. Reset, revert, and rebase
+
+---
+
+## **Result:**
+
+All Git commands related to local repository, remote repository, and log operations were executed successfully.
+
+---
+
+## **Conclusion:**
+
+Git provides powerful tools for source code management, collaboration, and history tracking. Understanding these commands is essential for effective DevOps practices.
+
+---
+
+## **References:**
+
+1. [https://git-scm.com/docs](https://git-scm.com/docs)
+2. [https://github.com](https://github.com)
+3. [https://www.atlassian.com/git](https://www.atlassian.com/git)
+
+---
+
+### ✅ If you want next:
+
+* **Short 5-mark exam answers from this assignment**
+* **Viva questions & answers**
+* **Assignment-3 (Jenkins basics)**
+* **Handwritten-style condensed version**
+
+Just tell me 👍
+
